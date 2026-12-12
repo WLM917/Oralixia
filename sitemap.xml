@@ -16,7 +16,7 @@
   </url>
   <url>
     <loc>https://www.oralixia.com/guides/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -89,6 +89,12 @@
   <url>
     <loc>https://www.oralixia.com/guides/parlez-moi-d-un-echec.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.oralixia.com/guides/stress-entretien.html</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
